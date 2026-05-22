@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apex High — Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">
+      <div class="logo-icon">A</div>
+      <span>Apex High</span>
+    </div>
+    <nav class="nav">
+      <a href="#" class="nav-item active" data-page="dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        Dashboard
+      </a>
+      <a href="#" class="nav-item" data-page="students">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Students
+      </a>
+      <a href="#" class="nav-item" data-page="teachers">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 3H8L6 7h12l-2-4z"/><circle cx="12" cy="14" r="2"/></svg>
+        Teachers
+      </a>
+      <a href="#" class="nav-item" data-page="classes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        Classes
+      </a>
+      <a href="#" class="nav-item" data-page="attendance">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg>
+        Attendance
+      </a>
+      <a href="#" class="nav-item" data-page="grades">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Grades
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-pill">
+        <div class="user-avatar">AD</div>
+        <div>
+          <div class="user-name">Admin</div>
+          <div class="user-role">Super Admin</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MOBILE TOGGLE -->
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+
+  <!-- MAIN -->
+  <main class="main" id="main">
+
+    <!-- DASHBOARD PAGE -->
+    <section class="page active" id="page-dashboard">
+      <header class="page-header">
+        <div>
+          <p class="breadcrumb">Home</p>
+          <h1>Dashboard</h1>
+        </div>
+        <div class="header-date" id="headerDate"></div>
+      </header>
+
+      <div class="stat-grid">
+        <div class="stat-card" style="--accent:#6C63E0">
+          <div class="stat-icon" style="background:#ede9ff">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#6C63E0" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Total Students</span>
+            <span class="stat-value" data-target="1248">0</span>
+          </div>
+        </div>
+        <div class="stat-card" style="--accent:#F4845F">
+          <div class="stat-icon" style="background:#fdf0eb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F4845F" stroke-width="2"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 3H8L6 7h12l-2-4z"/></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Teachers</span>
+            <span class="stat-value" data-target="86">0</span>
+          </div>
+        </div>
+        <div class="stat-card" style="--accent:#1DBBAA">
+          <div class="stat-icon" style="background:#e3f8f6">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1DBBAA" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Active Classes</span>
+            <span class="stat-value" data-target="34">0</span>
+          </div>
+        </div>
+        <div class="stat-card" style="--accent:#F4C430">
+          <div class="stat-icon" style="background:#fdf8e7">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F4C430" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="stat-info">
+            <span class="stat-label">Avg. Grade</span>
+            <span class="stat-value" data-target="78">0</span><span class="stat-unit">%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-row">
+        <div class="card">
+          <h2 class="card-title">Recent Students</h2>
+          <table class="data-table">
+            <thead><tr><th>Name</th><th>Grade</th><th>Status</th></tr></thead>
+            <tbody id="recentStudents"></tbody>
+          </table>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Attendance Overview</h2>
+          <div class="bar-chart" id="attendanceChart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDENTS PAGE -->
+    <section class="page" id="page-students">
+      <header class="page-header">
+        <div>
+          <p class="breadcrumb">Home / Students</p>
+          <h1>Students</h1>
+        </div>
+        <button class="btn-primary" id="addStudentBtn">+ Add Student</button>
+      </header>
+      <div class="card">
+        <div class="table-toolbar">
+          <input class="search-input" id="studentSearch" placeholder="Search students…" type="text"/>
+          <select class="filter-select" id="gradeFilter">
+            <option value="">All Grades</option>
+            <option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+          </select>
+        </div>
+        <table class="data-table">
+          <thead><tr><th>ID</th><th>Name</th><th>Grade</th><th>GPA</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="studentsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TEACHERS PAGE -->
+    <section class="page" id="page-teachers">
+      <header class="page-header">
+        <div>
+          <p class="breadcrumb">Home / Teachers</p>
+          <h1>Teachers</h1>
+        </div>
+        <button class="btn-primary">+ Add Teacher</button>
+      </header>
+      <div class="teachers-grid" id="teachersGrid"></div>
+    </section>
+
+    <!-- CLASSES PAGE -->
+    <section class="page" id="page-classes">
+      <header class="page-header">
+        <div>
+          <p class="breadcrumb">Home / Classes</p>
+          <h1>Classes</h1>
+        </div>
+        <button class="btn-primary">+ New Class</button>
+      </header>
+      <div class="classes-grid" id="classesGrid"></div>
+    </section>
+
+    <!-- ATTENDANCE PAGE -->
+    <section class="page" id="page-attendance">
+      <header class="page-header">
+        <div>
+          <p class="breadcrumb">Home / Attendance</p>
+          <h1>Attendance</h1>
+        </div>
+        <div class="header-date" id="attDate"></div>
+      </header>
+      <div class="card">
+        <div class="table-toolbar">
+          <select class="filter-select" id="classFilter">
+            <option>Grade 9 — Math</option><option>Grade 10 — English</option><option>Grade 11 — Biology</option><option>Grade 12 — History</option>
+          </select>
+        </div>
+        <table class="data-table">
+          <thead><tr><th>Student</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Rate</th></tr></thead>
+          <tbody id="attendanceBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- GRADES PAGE -->
+    <section class="page" id="page-grades">
+      <header class="page-header">
+        <div>
+          <p class="breadcrumb">Home / Grades</p>
+          <h1>Grades</h1>
+        </div>
+      </header>
+      <div class="card">
+        <table class="data-table">
+          <thead><tr><th>Student</th><th>Math</th><th>English</th><th>Science</th><th>History</th><th>GPA</th><th>Rank</th></tr></thead>
+          <tbody id="gradesBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">Add Student</h2>
+        <button class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="e.g. Amara"/></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="e.g. Tesfaye"/></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Grade</label>
+            <select><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select>
+          </div>
+          <div class="form-group"><label>Date of Birth</label><input type="date"/></div>
+        </div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="student@apexhigh.edu"/></div>
+        <div class="form-group"><label>Parent / Guardian Contact</label><input type="tel" placeholder="+251 9 __ __ __ __"/></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-ghost" id="modalCancel">Cancel</button>
+        <button class="btn-primary" id="modalSave">Save Student</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
